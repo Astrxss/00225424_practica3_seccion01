@@ -1,0 +1,43 @@
+:root {
+    --blue: #1e90ff;
+    --while: #ffffff;
+    --black: #000000;
+}
+
+.shooping-cart{
+    width: 30%;
+    height: 50px;
+    background-color: var(--white);
+    animation: slideIn 3s ease-in-out; 
+}
+
+.btn-pay {
+    color: var(--while);
+    margin:10px 5px;
+    border-radius: 8px;
+    padding: 5px;
+    background-color: var(--blue);
+    width: 33%;
+    text-decoration: none;
+}
+
+.btn-pay:hover {
+    color: var(--black);
+    margin:10px 5px;
+    border-radius: 8px;
+    padding: 5px;
+    background-color: var(--while);
+    width: 33%;
+    text-decoration: none;
+}
+
+@keyframes slideIn {
+    from{
+        transform: translateX(-100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}

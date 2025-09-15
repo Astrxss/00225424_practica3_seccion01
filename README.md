@@ -1,0 +1,3 @@
+Actualice la página en su navegador y pregúntese ¿Puedo diseñar toda mi web usando GRID? Porqué se dan estos cambios entre tan pocas líneas de diseño CSS.
+RESPUESTA:
+CSS Grid nos permite realizar grandes modificaciones gracias a su sistema de maquetación bidimensional, el cual brinda un control completo sobre la disposición de filas y columnas. Esto facilita estructurar interfaces muy complejas de forma ordenada y adaptable. Por esta razón, con pocas líneas de código se logran cambios significativos, ya que está enfocado principalmente en tareas de posicionamiento.

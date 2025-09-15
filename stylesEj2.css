@@ -1,0 +1,38 @@
+:root {
+    --blue: #1e90ff;
+    --while: #ffffff;
+    --pink: #E12AFB;
+}
+
+.box {
+    display: flex;
+    background-color: var(--pink);
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.box div{
+    margin:10px 5px;
+    border-radius: 8px;
+    padding: 5px;
+    background-color: var(--blue);
+    width: 33%;
+}
+
+.blox div:first-child{
+    width: 64%;
+}
+
+/*
+.box div{
+    flex-grow: 4;
+    margin:10px 5px;
+    border-radius: 8px;
+    padding: 5px;
+    background-color: var(--blue);
+}
+
+.blox div:first-child{
+    flex-grow: 12;
+}
+*/
